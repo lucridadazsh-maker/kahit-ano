@@ -1,0 +1,43 @@
+<!DOCTYPE HTML>
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>animations ni lucrida</title>
+
+</head>
+
+<style>
+
+	@keyframes myAnimation {
+		from {
+			transform: translateX(-20%);
+		}
+		to {
+			transform: translateX(115%);
+		}
+}
+
+
+div {
+  animation-name: myAnimation;
+  animation-duration: 5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+img {
+  width: 300px;
+}
+</style>
+<body>
+	<div>
+	<img src="BMWANIM.png">	
+	</div>
+
+	<div>
+		<img src="PorscheANIM.png">
+	</div>
+</body>
+</html>
